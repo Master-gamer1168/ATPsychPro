@@ -47,6 +47,7 @@ study/                                    ← OUR STUDY (effort heuristic replic
   workbook-completed.md                     FULL workbook pp. 2–10 filled in (group notes + data sheets)
   collaboration-journal.html                Leonard's collaboration journal, Sessions 1–6 filled (source of the Google Doc)
   report-drafts/discussion.md               Discussion section draft (revised structure, ~670 words)
+  report-breakdown.md                       step-by-step plan for writing the full report (guide + sample + our numbers)
   workbook-transcription.md                 handwritten workbook, transcribed
   original/Choosing_a_study_workbook.pdf    workbook scan
   data/
