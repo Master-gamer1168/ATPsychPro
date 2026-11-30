@@ -24,6 +24,8 @@ A section-by-section plan for **our** report. Each section shows:
 | Appendices A–E | not counted | To do |
 | **Main body total** | **~2,090** (limit 1,800–2,200) | |
 
+**Template:** [`report-drafts/report-template.docx`](report-drafts/report-template.docx) (also in Google Drive as "Research Report TEMPLATE – Effort Heuristic Replication (Block A1)") has this whole structure laid out in the sample's format, with Table 1, Figure 1, the reference and Appendix E already filled in.
+
 **Writing order:** Introduction → Method → Results → Discussion → Abstract → Title page → References → Appendices.
 
 **Before you start, fix these three things:**
