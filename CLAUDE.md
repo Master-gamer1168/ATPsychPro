@@ -19,3 +19,4 @@ This repo is a resource bank for an **AT Psychology group-project research repor
 - `study/workbook-completed.md` is the filled-in class workbook. Its content may come **only** from the group's own workbook photos (`study/original/`) and the data sheets (`study/data/`); anything else is marked ✏️ FILL IN rather than invented.
 - The study's DV is the mean of the likeability and quality ratings (1–11; scale confirmed by the owner), per the workbook. The main test is a one-tailed Wilcoxon signed-rank on that combined score. After the pilot, the IV levels are 1 week vs 2 days, not 20 hrs vs 2 hrs.
 - Verify numbers before stating them (`python3 tools/stats.py demo` reproduces the sample's Appendix E).
+- The complete report lives in `study/report/`. Edit `report.md`, then run `check_report.py` (all hard gates must pass) and `build_report.py`. Numbers in tables and Appendix E are generated from the data, never typed.

@@ -48,6 +48,7 @@ study/                                    ← OUR STUDY (effort heuristic replic
   collaboration-journal.html                Leonard's collaboration journal, Sessions 1–6 filled (source of the Google Doc)
   report-drafts/discussion.md               Discussion section draft (revised structure, ~670 words)
   report-breakdown.md                       step-by-step plan for writing the full report (guide + sample + our numbers)
+  report/                                   THE COMPLETE REPORT: report.md (source) → report.docx (Google Doc), check_report.py + CHECKS.md (rubric gates)
   report-drafts/report-template.docx        report template in the sample's format (source of the Google Doc); rebuild with build_report_template.py
   workbook-transcription.md                 handwritten workbook, transcribed
   original/Choosing_a_study_workbook.pdf    workbook scan
